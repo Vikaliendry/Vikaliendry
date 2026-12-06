@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I’m Vikaliendry 👋
 
-<!--
-**Vikaliendry/Vikaliendry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer based in Jakarta, with nearly 3 years of experience building
+web and mobile applications using React.js, Next.js, and React Native.
 
-Here are some ideas to get you started:
+## What I’m working on
+- Building web and mobile apps at PT Pharos Indonesia
+- Learning TypeScript, Node.js, and SQL
+- Working toward becoming a Fullstack Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech stack
+**Frontend:** React.js · Next.js · JavaScript · HTML5 · CSS3
+**Mobile:** React Native
+**UI:** Material UI · Responsive Design
+**Data & Realtime:** REST APIs · Axios · WebSocket
+**Tools:** Git · GitHub
+
+## Featured
+- 🌐 [Portfolio website](https://vikaliendry-portfolio.vercel.app) (Next.js + TypeScript)
+
+## Let’s connect
+- 💼 [LinkedIn](https://www.linkedin.com/in/vikaliendry-nathayana/)
+- 🌐 [Portfolio](https://vikaliendry-portfolio.vercel.app)
